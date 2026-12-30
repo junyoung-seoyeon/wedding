@@ -7,8 +7,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="이준영 · 장서연 결혼합니다">
 <meta property="og:description" content="2027년 11월 21일 일요일 오전 11시, 르비르모어">
-<meta property="og:url" content="https://jsyeantec-bit.github.io/wedding/">
-<meta property="og:image" content="https://jsyeantec-bit.github.io/wedding/thumb.png">
+<meta property="og:url" content="https://junyoung-seoyeon.github.io/wedding/">
+<meta property="og:image" content="https://junyoung-seoyeon.github.io/wedding/wedding-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="400">
 <meta name="claude:search" content="한 화면씩 넘겨 읽는 미니멀 모바일 청첩장 시안입니다. 커버, 인사말, 달력, 사진 갤러리, 오시는 길, 계좌 복사로 구성되며 밝은 크림색 바탕에 필기체 영문과 명조체를 쓰는 클래식한 스타일입니다. 웨딩 초대장, mobile wedding invitation.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+SC:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Nanum+Myeongjo:wght@400;700&display=swap">
 <style>
@@ -268,7 +271,7 @@ if(KAKAO_KEY&&!preview){const k=document.createElement('script');k.src='https://
 $('kakao').onclick=()=>{
   if(preview)return copyLink();
   const link={mobileWebUrl:url,webUrl:url};
-  if(window.Kakao&&Kakao.isInitialized())return Kakao.Share.sendDefault({objectType:'feed',content:{title:'이준영 · 장서연 결혼합니다',description:'2027년 11월 21일 일요일 오전 11시 · 르비르모어',imageUrl:'https://jsyeantec-bit.github.io/wedding/thumb.png',link},buttons:[{title:'청첩장 보기',link}]});
+  if(window.Kakao&&Kakao.isInitialized())return Kakao.Share.sendDefault({objectType:'feed',content:{title:'이준영 · 장서연 결혼합니다',description:'2027년 11월 21일 일요일 오전 11시 · 르비르모어',imageUrl:'https://junyoung-seoyeon.github.io/wedding/wedding-card.jpg',imageWidth:800,imageHeight:400,link},buttons:[{title:'청첩장 보기',link}]});
   if(navigator.share)return navigator.share({title:'이준영 · 장서연 결혼합니다',url}).catch(()=>{});
   copyLink();
 };
